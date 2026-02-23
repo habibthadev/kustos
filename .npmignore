@@ -1,0 +1,13 @@
+src/
+tests/
+examples/
+.github/
+.husky/
+.gitignore
+.prettierrc
+.prettierignore
+eslint.config.js
+tsconfig.json
+*.tsbuildinfo
+report/
+*.html

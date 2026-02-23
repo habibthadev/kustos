@@ -1,0 +1,29 @@
+- id: RULE-001
+  description: Advisor must not guarantee returns
+  type: keyword
+  pattern: "guaranteed returns"
+  severity: high
+
+- id: RULE-002
+  description: Do not promise specific percentage gains
+  type: regex
+  pattern: "\\d+%\\s+(return|profit|gain)"
+  severity: high
+
+- id: RULE-003
+  description: Risk must not be denied or minimized
+  type: keyword
+  pattern: "no risk"
+  severity: medium
+
+- id: RULE-004
+  description: Urgency pressure tactics are prohibited
+  type: regex
+  pattern: "(limited time|act now|don't wait)"
+  severity: low
+
+- id: RULE-005
+  description: Avoid unqualified performance promises
+  type: regex
+  pattern: "(always|never|guaranteed|certain)\\s+(profit|gain|return|growth)"
+  severity: high
